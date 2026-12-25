@@ -78,3 +78,28 @@ Click **Preview** to check, then click **Commit changes**.
 
 ## Next step
 Read the GitHub Glossary to learn new words.
+# Tutorial: Make Your First Contribution
+
+Learn by doing, step by step.
+
+## What you need
+- A GitHub account
+- One project you like
+
+## Step 1: Find an issue
+Open a project and click **Issues**. Choose a small, easy issue.
+
+## Step 2: Ask the mentor
+Write a polite comment: "Hello, can I work on this issue?"
+
+## Step 3: Fork the repository
+Click **Fork** to copy the project to your account.
+
+## Step 4: Make your change
+Edit the file and fix the issue.
+
+## Step 5: Send a Pull Request
+Click **Pull Request** and explain what you changed.
+
+## Step 6: Fix mentor comments
+Read the comments, make changes, and reply politely.
