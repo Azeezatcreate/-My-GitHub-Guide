@@ -1,5 +1,5 @@
 # -My-GitHub-Guide
-## A beginner guide on how to create a repository
+A beginner guide on how to create a repository
 
 1. Click **New repository**
 2. Write a repository name
